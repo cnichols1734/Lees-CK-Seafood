@@ -164,7 +164,7 @@ body {
     align-items: center;
     justify-content: center;
     position: relative;
-    background: url('https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?w=1920&q=80') center/cover no-repeat;
+    background: url('../img/pexels-1155579-2410602.jpg') center/cover no-repeat;
     padding: 120px 24px;
 }
 
